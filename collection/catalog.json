@@ -1,0 +1,2374 @@
+{
+  "schema_version": 1,
+  "verified_on": "2026-12-04",
+  "skills": [
+    {
+      "name": "ppt-speech-writer",
+      "category": "academic",
+      "note": "逐页提取讲稿与写回备注或批注",
+      "repo": "AI272/speaker",
+      "revision": "a7b5b9d8b268d2b8cf8a4acc5e4b004a8911a93b",
+      "path": "ppt-speech-writer/SKILL.md",
+      "spdx": null,
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [],
+      "url": "https://github.com/AI272/speaker/blob/a7b5b9d8b268d2b8cf8a4acc5e4b004a8911a93b/ppt-speech-writer/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "academic-defense-beamer",
+      "category": "academic",
+      "note": "学术答辩与中文 LaTeX 演示",
+      "repo": "bahayonghang/academic-writing-skills",
+      "revision": "3f908f9866b9d086909494c3acdb46fd61a66054",
+      "path": "academic-writing-skills/academic-defense-beamer/SKILL.md",
+      "spdx": "NOASSERTION",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE",
+        "NOTICE"
+      ],
+      "url": "https://github.com/bahayonghang/academic-writing-skills/blob/3f908f9866b9d086909494c3acdb46fd61a66054/academic-writing-skills/academic-defense-beamer/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "beamer-academic",
+      "category": "academic",
+      "note": "论文到 Beamer 答辩材料",
+      "repo": "Faust-Donf/beamer-academic",
+      "revision": "788e125b0eb2e84b01a97819b443f0bd3ceaa836",
+      "path": "SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/Faust-Donf/beamer-academic/blob/788e125b0eb2e84b01a97819b443f0bd3ceaa836/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "academic-pptx",
+      "category": "academic",
+      "note": "学术报告、答辩和资助简报",
+      "repo": "Gabberflast/academic-pptx-skill",
+      "revision": "9f2b703ffe8d1449851617665ab1ffb3516d54ac",
+      "path": "SKILL.md",
+      "spdx": "MIT",
+      "declared_license": "Proprietary. LICENSE.txt has complete terms",
+      "license_note": "仓库标 MIT，技能声明专有许可",
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/Gabberflast/academic-pptx-skill/blob/9f2b703ffe8d1449851617665ab1ffb3516d54ac/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "latex-posters",
+      "category": "academic",
+      "note": "学术演示和科研海报",
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "revision": "4c84072e38c381581b8217a314211d24cc20a4d3",
+      "path": "skills/latex-posters/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE.md"
+      ],
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/latex-posters/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "pptx-posters",
+      "category": "academic",
+      "note": "学术演示和科研海报",
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "revision": "4c84072e38c381581b8217a314211d24cc20a4d3",
+      "path": "skills/pptx-posters/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": "MIT",
+      "license_note": null,
+      "license_paths": [
+        "LICENSE.md"
+      ],
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/pptx-posters/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "scientific-slides",
+      "category": "academic",
+      "note": "学术演示和科研海报",
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "revision": "4c84072e38c381581b8217a314211d24cc20a4d3",
+      "path": "skills/scientific-slides/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": "MIT license",
+      "license_note": null,
+      "license_paths": [
+        "LICENSE.md"
+      ],
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/scientific-slides/SKILL.md",
+      "snapshot": {
+        "directory": "snapshots/k-dense-ai--scientific-agent-skills--scientific-slides",
+        "spdx": "MIT",
+        "files": {
+          "SKILL.md.upstream": "b1d34b81d30789f561bd4ee3ddb373c9fb84bed25086794bebd842af46afbad6",
+          "LICENSE.md": "09b02a3c9df3053c55531d503357a9c7cde275970e6c3ceaa1ddf5f0e90b40c1"
+        }
+      }
+    },
+    {
+      "name": "slide-generation",
+      "category": "academic",
+      "note": "学术幻灯片生成",
+      "repo": "michaelboeding/skills",
+      "revision": "9e7cf764f36cc2bfe187280dd00517d4257f7432",
+      "path": "skills/slide-generation/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/michaelboeding/skills/blob/9e7cf764f36cc2bfe187280dd00517d4257f7432/skills/slide-generation/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "beamer",
+      "category": "academic",
+      "note": "学术 Beamer 创建、编译和审查",
+      "repo": "Noi1r/beamer-skill",
+      "revision": "f3d62c07f775530eddb13d435b91a9a86e7c9049",
+      "path": "beamer/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/Noi1r/beamer-skill/blob/f3d62c07f775530eddb13d435b91a9a86e7c9049/beamer/SKILL.md",
+      "snapshot": {
+        "directory": "snapshots/noi1r--beamer-skill--beamer",
+        "spdx": "MIT",
+        "files": {
+          "SKILL.md.upstream": "c07f8275b42fc13eb20d93e816763a5002db312090e3ecb495b13ef29a71d76f",
+          "LICENSE": "220e2a83bcfed215d5bf87478d9a8ffa9588f0b53cb5b31121aadfb843dc6efd"
+        }
+      }
+    },
+    {
+      "name": "presenting-conference-talks",
+      "category": "academic",
+      "note": "学术会议演讲设计",
+      "repo": "Orchestra-Research/AI-Research-SKILLs",
+      "revision": "773a52944ba4747a18bd4ae9ade53fff041adcbc",
+      "path": "20-ml-paper-writing/presenting-conference-talks/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": "MIT",
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/20-ml-paper-writing/presenting-conference-talks/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "paper2slides",
+      "category": "academic",
+      "note": "论文转幻灯片",
+      "repo": "QuZhan51496/paper2anything",
+      "revision": "72bf82dfe7bc8c170d64ed30086e178ddad50210",
+      "path": "paper2slides/SKILL.md",
+      "spdx": "Apache-2.0",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/QuZhan51496/paper2anything/blob/72bf82dfe7bc8c170d64ed30086e178ddad50210/paper2slides/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "paper-talk",
+      "category": "academic",
+      "note": "论文幻灯片、润色及演讲",
+      "repo": "wanshuiyin/Auto-claude-code-research-in-sleep",
+      "revision": "ae2e4ae49d12ed8cce01f4927c43c7ade97271df",
+      "path": "skills/paper-talk/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/ae2e4ae49d12ed8cce01f4927c43c7ade97271df/skills/paper-talk/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "slides-polish",
+      "category": "academic",
+      "note": "论文幻灯片、润色及演讲",
+      "repo": "wanshuiyin/Auto-claude-code-research-in-sleep",
+      "revision": "ae2e4ae49d12ed8cce01f4927c43c7ade97271df",
+      "path": "skills/slides-polish/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/ae2e4ae49d12ed8cce01f4927c43c7ade97271df/skills/slides-polish/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "beamer2pptx",
+      "category": "academic",
+      "note": "Beamer PDF 转 PPTX 并保留可编辑公式",
+      "repo": "xdmlxdml/beamer2pptx",
+      "revision": "1a9e7843433b3b281448dca278be512003cfe1e4",
+      "path": "beamer2pptx/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/xdmlxdml/beamer2pptx/blob/1a9e7843433b3b281448dca278be512003cfe1e4/beamer2pptx/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "paper-to-slides",
+      "category": "academic",
+      "note": "论文转幻灯片",
+      "repo": "Yash-Kavaiya/research-scholar-agent-skills",
+      "revision": "9f9a15f9ee294b51b386739f6ed249d2f0a10522",
+      "path": "skills/paper-to-slides/SKILL.md",
+      "spdx": null,
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [],
+      "url": "https://github.com/Yash-Kavaiya/research-scholar-agent-skills/blob/9f9a15f9ee294b51b386739f6ed249d2f0a10522/skills/paper-to-slides/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "nature-paper2ppt",
+      "category": "academic",
+      "note": "论文转科研演示文稿",
+      "repo": "Yuan1z0825/nature-skills",
+      "revision": "6a259d65ec230815560d67dec4f56154a4cfbd49",
+      "path": "skills/nature-paper2ppt/SKILL.md",
+      "spdx": "Apache-2.0",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/Yuan1z0825/nature-skills/blob/6a259d65ec230815560d67dec4f56154a4cfbd49/skills/nature-paper2ppt/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "office-academic-skill",
+      "category": "academic",
+      "note": "中文科研报告和学术 PPT",
+      "repo": "zLanqing/codex-claude-academic-skills",
+      "revision": "7ed6377f0efb6a38951b48ef03b19d996e454b1f",
+      "path": "office-academic-skill/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/zLanqing/codex-claude-academic-skills/blob/7ed6377f0efb6a38951b48ef03b19d996e454b1f/office-academic-skill/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "thesis-defense-pptx",
+      "category": "academic",
+      "note": "按指定模板从 PDF 或 LaTeX 生成答辩 PPTX",
+      "repo": "zouchenzhen/thesis-defense-pptx-skill",
+      "revision": "7cf83b6fe264410aec39ab73d8cfa48f1c9a73bb",
+      "path": "skills/thesis-defense-pptx/SKILL.md",
+      "spdx": "Apache-2.0",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE",
+        "NOTICE"
+      ],
+      "url": "https://github.com/zouchenzhen/thesis-defense-pptx-skill/blob/7cf83b6fe264410aec39ab73d8cfa48f1c9a73bb/skills/thesis-defense-pptx/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "paper-slides",
+      "category": "academic",
+      "note": "论文幻灯片、润色与演讲",
+      "repo": "Zyan0012/ARIS",
+      "revision": "99572453f902941db6dcfdb224fd456c9842fd40",
+      "path": "skills/paper-slides/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/Zyan0012/ARIS/blob/99572453f902941db6dcfdb224fd456c9842fd40/skills/paper-slides/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "ppt-generation",
+      "category": "cloud",
+      "note": "DeerFlow 的演示生成模块",
+      "repo": "bytedance/deer-flow",
+      "revision": "0f270dfc5b21a66f8489ceffd23da658195da226",
+      "path": "skills/public/ppt-generation/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/bytedance/deer-flow/blob/0f270dfc5b21a66f8489ceffd23da658195da226/skills/public/ppt-generation/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "course-slides",
+      "category": "cloud",
+      "note": "通过本地 CLI 创建编辑演示",
+      "repo": "genspark-ai/genoffice",
+      "revision": "0917fd540c77a4f1dada5820fa9a6136db5ecbf2",
+      "path": "skills/recommended/course-slides/SKILL.md",
+      "spdx": "Apache-2.0",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE",
+        "LICENSE-UNICODE.txt",
+        "LICENSE-WORDNET.txt",
+        "NOTICE"
+      ],
+      "url": "https://github.com/genspark-ai/genoffice/blob/0917fd540c77a4f1dada5820fa9a6136db5ecbf2/skills/recommended/course-slides/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "slide-planner",
+      "category": "cloud",
+      "note": "通过本地 CLI 创建编辑演示",
+      "repo": "genspark-ai/genoffice",
+      "revision": "0917fd540c77a4f1dada5820fa9a6136db5ecbf2",
+      "path": "skills/recommended/slide-planner/SKILL.md",
+      "spdx": "Apache-2.0",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE",
+        "LICENSE-UNICODE.txt",
+        "LICENSE-WORDNET.txt",
+        "NOTICE"
+      ],
+      "url": "https://github.com/genspark-ai/genoffice/blob/0917fd540c77a4f1dada5820fa9a6136db5ecbf2/skills/recommended/slide-planner/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "gws-slides",
+      "category": "cloud",
+      "note": "Google Slides 官方 CLI 技能与示例",
+      "repo": "googleworkspace/cli",
+      "revision": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "path": "skills/gws-slides/SKILL.md",
+      "spdx": "Apache-2.0",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/googleworkspace/cli/blob/8e945eed02a8230af122ec6247cc218d28c1f1ce/skills/gws-slides/SKILL.md",
+      "snapshot": {
+        "directory": "snapshots/googleworkspace--cli--gws-slides",
+        "spdx": "Apache-2.0",
+        "files": {
+          "SKILL.md.upstream": "ac0feaccf8292d5a8de0f4e3fbbdc20b94cf15afea652d127ddc12f631e190a3",
+          "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      }
+    },
+    {
+      "name": "recipe-create-presentation",
+      "category": "cloud",
+      "note": "Google Slides 官方 CLI 技能与示例",
+      "repo": "googleworkspace/cli",
+      "revision": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "path": "skills/recipe-create-presentation/SKILL.md",
+      "spdx": "Apache-2.0",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/googleworkspace/cli/blob/8e945eed02a8230af122ec6247cc218d28c1f1ce/skills/recipe-create-presentation/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "gamma",
+      "category": "cloud",
+      "note": "通过 Gamma 生成演示文稿",
+      "repo": "hlb/gamma-claude-skill",
+      "revision": "5ea63b23771da76885f72c646efb80032e5eda37",
+      "path": "SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/hlb/gamma-claude-skill/blob/5ea63b23771da76885f72c646efb80032e5eda37/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "qiaomu-anything-to-notebooklm",
+      "category": "cloud",
+      "note": "NotebookLM 资料转演示",
+      "repo": "joeseesun/qiaomu-anything-to-notebooklm",
+      "revision": "cea6ceee8cdcd01a573af5ae75c2d3cffc20650b",
+      "path": "SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/joeseesun/qiaomu-anything-to-notebooklm/blob/cea6ceee8cdcd01a573af5ae75c2d3cffc20650b/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "qiaomu-ppt",
+      "category": "cloud",
+      "note": "中文演示自动化",
+      "repo": "joeseesun/qiaomu-ppt",
+      "revision": "b9b3c1729ba2eb3cc578b499fabafa9235e43045",
+      "path": "SKILL.md",
+      "spdx": "AGPL-3.0",
+      "declared_license": "AGPL-3.0-only",
+      "license_note": null,
+      "license_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "url": "https://github.com/joeseesun/qiaomu-ppt/blob/b9b3c1729ba2eb3cc578b499fabafa9235e43045/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "lark-slides",
+      "category": "cloud",
+      "note": "飞书／Lark 演示文稿",
+      "repo": "larksuite/cli",
+      "revision": "71f8b946f483575999994023b31453eddf8110e8",
+      "path": "skills/lark-slides/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/larksuite/cli/blob/71f8b946f483575999994023b31453eddf8110e8/skills/lark-slides/SKILL.md",
+      "snapshot": {
+        "directory": "snapshots/larksuite--cli--lark-slides",
+        "spdx": "MIT",
+        "files": {
+          "SKILL.md.upstream": "2b2b912438270cc52c61211c9886f9648f6b81b94a896ab68b409daabcdb9701",
+          "LICENSE": "c969fc7e3af68e6bf40b0d8dd9c3dcc377eb685a2139535b203b39fdcad739ee"
+        }
+      }
+    },
+    {
+      "name": "canva-branded-presentation",
+      "category": "cloud",
+      "note": "Canva 品牌演示工作流",
+      "repo": "openai/plugins",
+      "revision": "981b02c0c44058b595f3b4180002c3ae3c806d40",
+      "path": "plugins/canva/skills/canva-branded-presentation/SKILL.md",
+      "spdx": null,
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [],
+      "url": "https://github.com/openai/plugins/blob/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/canva/skills/canva-branded-presentation/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "image-to-editable-pptx",
+      "category": "image",
+      "note": "研究图与幻灯片的元素级重建",
+      "repo": "Arinin77/image2editable-ppt",
+      "revision": "e4165af6bb479ac1b8bb5573162108c453a751cc",
+      "path": "skills/image-to-editable-pptx/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE",
+        "skills/image-to-editable-pptx/LICENSE"
+      ],
+      "url": "https://github.com/Arinin77/image2editable-ppt/blob/e4165af6bb479ac1b8bb5573162108c453a751cc/skills/image-to-editable-pptx/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "GordenImage2PPTX",
+      "category": "image",
+      "note": "图像生成与可编辑 PPTX 重建",
+      "repo": "GordenSun/GordenSuperPPTSkills",
+      "revision": "8c05583dab8334182b71738e8dfbbec5c56a1951",
+      "path": "GordenImage2PPTX/SKILL.md",
+      "spdx": null,
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [],
+      "url": "https://github.com/GordenSun/GordenSuperPPTSkills/blob/8c05583dab8334182b71738e8dfbbec5c56a1951/GordenImage2PPTX/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "ian-handdrawn-ppt",
+      "category": "image",
+      "note": "中文手绘技术幻灯片图像",
+      "repo": "helloianneo/ian-handdrawn-ppt",
+      "revision": "7b832a406da0a775123a9be5c784327a1b1d1356",
+      "path": "ian-handdrawn-ppt/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "url": "https://github.com/helloianneo/ian-handdrawn-ppt/blob/7b832a406da0a775123a9be5c784327a1b1d1356/ian-handdrawn-ppt/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "baoyu-slide-deck",
+      "category": "image",
+      "note": "大纲、风格与成套幻灯片图片",
+      "repo": "JimLiu/baoyu-skills",
+      "revision": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+      "path": "skills/baoyu-slide-deck/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/JimLiu/baoyu-skills/blob/bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c/skills/baoyu-slide-deck/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "codex-ppt",
+      "category": "image",
+      "note": "整页视觉图生成与图片型 PPTX",
+      "repo": "ningzimu/codex-ppt-skill",
+      "revision": "781c3cc1a29fe91bda3392b684d104a13342dace",
+      "path": "skills/codex-ppt/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/ningzimu/codex-ppt-skill/blob/781c3cc1a29fe91bda3392b684d104a13342dace/skills/codex-ppt/SKILL.md",
+      "snapshot": {
+        "directory": "snapshots/ningzimu--codex-ppt-skill--codex-ppt",
+        "spdx": "MIT",
+        "files": {
+          "SKILL.md.upstream": "dce8b7ef2c3610fba7bf74115904f460ae1f64b54b50c0f4504f66fd65e5d2bb",
+          "LICENSE": "68e435621ab299c7cbe3ad8f088e877f9bca76508c621f27a697606df8ff2154"
+        }
+      }
+    },
+    {
+      "name": "image-to-editable-ppt",
+      "category": "image",
+      "note": "从图片、PDF 或图片型 PPTX 重建可编辑页",
+      "repo": "ningzimu/image-to-editable-ppt-skill",
+      "revision": "b7be494e31a0ed56ef98716891db5474606b8cdf",
+      "path": "skills/image-to-editable-ppt/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/ningzimu/image-to-editable-ppt-skill/blob/b7be494e31a0ed56ef98716891db5474606b8cdf/skills/image-to-editable-ppt/SKILL.md",
+      "snapshot": {
+        "directory": "snapshots/ningzimu--image-to-editable-ppt-skill--image-to-editable-ppt",
+        "spdx": "MIT",
+        "files": {
+          "SKILL.md.upstream": "899725dfaaadc7ba36f9a4f8864358312f7b4fd5b0ffc39fc09d8cc0be7240c5",
+          "LICENSE": "68e435621ab299c7cbe3ad8f088e877f9bca76508c621f27a697606df8ff2154"
+        }
+      }
+    },
+    {
+      "name": "ppt-image-first",
+      "category": "image",
+      "note": "图片优先 PPT 工作流",
+      "repo": "NyxTides/ppt-image-first",
+      "revision": "87a300a559a2a55097fab337241218c6557bfa23",
+      "path": "SKILL.md",
+      "spdx": "Apache-2.0",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/NyxTides/ppt-image-first/blob/87a300a559a2a55097fab337241218c6557bfa23/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "slide-image-to-editable-pptx",
+      "category": "image",
+      "note": "截图转可编辑幻灯片",
+      "repo": "w1163222589-coder/slide-image-to-editable-pptx",
+      "revision": "50400f53ab4714bed4e5745c30a63923ac2857e8",
+      "path": "SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/w1163222589-coder/slide-image-to-editable-pptx/blob/50400f53ab4714bed4e5745c30a63923ac2857e8/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "nature-image2ppt",
+      "category": "image",
+      "note": "科研视觉重建为可编辑 PPTX",
+      "repo": "Yuan1z0825/nature-skills",
+      "revision": "6a259d65ec230815560d67dec4f56154a4cfbd49",
+      "path": "skills/nature-image2ppt/SKILL.md",
+      "spdx": "Apache-2.0",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE",
+        "skills/nature-image2ppt/LICENSE"
+      ],
+      "url": "https://github.com/Yuan1z0825/nature-skills/blob/6a259d65ec230815560d67dec4f56154a4cfbd49/skills/nature-image2ppt/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "minorun-marp",
+      "category": "markdown",
+      "note": "日文演讲与 Marp 工作流",
+      "repo": "minorun365/minorun-marp-skill",
+      "revision": "9d8495be7c628643b87c971f6f658f428d6e448d",
+      "path": "skills/minorun-marp/SKILL.md",
+      "spdx": "Apache-2.0",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE",
+        "NOTICE"
+      ],
+      "url": "https://github.com/minorun365/minorun-marp-skill/blob/9d8495be7c628643b87c971f6f658f428d6e448d/skills/minorun-marp/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "marp-slide-quality",
+      "category": "markdown",
+      "note": "Marp 版面分析与质量复核",
+      "repo": "nibzard/marp-slide-quality",
+      "revision": "f131eaafdd33368728e799944b0890d5d2d9ebae",
+      "path": "SKILL.md",
+      "spdx": "Apache-2.0",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/nibzard/marp-slide-quality/blob/f131eaafdd33368728e799944b0890d5d2d9ebae/SKILL.md",
+      "snapshot": {
+        "directory": "snapshots/nibzard--marp-slide-quality--marp-slide-quality",
+        "spdx": "Apache-2.0",
+        "files": {
+          "SKILL.md.upstream": "bbad94092e48173e5b97242dddd5dee6bbfd079dec1e903e238d512e31fcbd77",
+          "LICENSE": "3d0c0e735195334d2f65254b67d7834dcdd5bb085872ea5668a1cd8b7cedc7a0"
+        }
+      }
+    },
+    {
+      "name": "create-marp-deck",
+      "category": "markdown",
+      "note": "Marp 幻灯片编写",
+      "repo": "Omerr/claude-skills",
+      "revision": "951ec05e00a69ea7c4d3829751ca84ce592484fc",
+      "path": "skills/create-marp-deck/SKILL.md",
+      "spdx": null,
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [],
+      "url": "https://github.com/Omerr/claude-skills/blob/951ec05e00a69ea7c4d3829751ca84ce592484fc/skills/create-marp-deck/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "marp-deck-checker",
+      "category": "markdown",
+      "note": "Marp 大纲、生成、视觉和验收技能",
+      "repo": "raffaelecamanzo/skills",
+      "revision": "df3007f1792b14d34be63d5194dc21b66a0a8771",
+      "path": "marp/marp-deck-checker/SKILL.md",
+      "spdx": null,
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [],
+      "url": "https://github.com/raffaelecamanzo/skills/blob/df3007f1792b14d34be63d5194dc21b66a0a8771/marp/marp-deck-checker/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "marp-deck-gen",
+      "category": "markdown",
+      "note": "Marp 大纲、生成、视觉和验收技能",
+      "repo": "raffaelecamanzo/skills",
+      "revision": "df3007f1792b14d34be63d5194dc21b66a0a8771",
+      "path": "marp/marp-deck-gen/SKILL.md",
+      "spdx": null,
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [],
+      "url": "https://github.com/raffaelecamanzo/skills/blob/df3007f1792b14d34be63d5194dc21b66a0a8771/marp/marp-deck-gen/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "marp-deck-planner",
+      "category": "markdown",
+      "note": "Marp 大纲、生成、视觉和验收技能",
+      "repo": "raffaelecamanzo/skills",
+      "revision": "df3007f1792b14d34be63d5194dc21b66a0a8771",
+      "path": "marp/marp-deck-planner/SKILL.md",
+      "spdx": null,
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [],
+      "url": "https://github.com/raffaelecamanzo/skills/blob/df3007f1792b14d34be63d5194dc21b66a0a8771/marp/marp-deck-planner/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "marp-deck-visual-designer",
+      "category": "markdown",
+      "note": "Marp 大纲、生成、视觉和验收技能",
+      "repo": "raffaelecamanzo/skills",
+      "revision": "df3007f1792b14d34be63d5194dc21b66a0a8771",
+      "path": "marp/marp-deck-visual-designer/SKILL.md",
+      "spdx": null,
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [],
+      "url": "https://github.com/raffaelecamanzo/skills/blob/df3007f1792b14d34be63d5194dc21b66a0a8771/marp/marp-deck-visual-designer/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "marp-deck-workflow",
+      "category": "markdown",
+      "note": "Marp 大纲、生成、视觉和验收技能",
+      "repo": "raffaelecamanzo/skills",
+      "revision": "df3007f1792b14d34be63d5194dc21b66a0a8771",
+      "path": "marp/marp-deck-workflow/SKILL.md",
+      "spdx": null,
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [],
+      "url": "https://github.com/raffaelecamanzo/skills/blob/df3007f1792b14d34be63d5194dc21b66a0a8771/marp/marp-deck-workflow/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "marp-slides",
+      "category": "markdown",
+      "note": "Marp 样式、布局和示例",
+      "repo": "robonuggets/marp-slides",
+      "revision": "7ef93e98bcc728d4c2f0a8ea83b0d1ed8982ceef",
+      "path": "SKILL.md",
+      "spdx": null,
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [],
+      "url": "https://github.com/robonuggets/marp-slides/blob/7ef93e98bcc728d4c2f0a8ea83b0d1ed8982ceef/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "slidev",
+      "category": "markdown",
+      "note": "Slidev 官方 Markdown 演示技能",
+      "repo": "slidevjs/slidev",
+      "revision": "dd05e1d93e4fd1aa23ff68714f25886abac92be2",
+      "path": "skills/slidev/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/slidevjs/slidev/blob/dd05e1d93e4fd1aa23ff68714f25886abac92be2/skills/slidev/SKILL.md",
+      "snapshot": {
+        "directory": "snapshots/slidevjs--slidev--slidev",
+        "spdx": "MIT",
+        "files": {
+          "SKILL.md.upstream": "1191181966c0fa9c0fe5706cf9ee6e2354d79acef36364f6a713954cf93300c4",
+          "LICENSE": "42ccc89fea49360da73708efaad553c018a4959baa1d7e51e4ff7b721e31b1a2"
+        }
+      }
+    },
+    {
+      "name": "marp-slide",
+      "category": "markdown",
+      "note": "用 Markdown 构建 Marp 演示",
+      "repo": "softaworks/agent-toolkit",
+      "revision": "3027f20f3181758385a1bb8c022d4041dfb4de84",
+      "path": "skills/marp-slide/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/softaworks/agent-toolkit/blob/3027f20f3181758385a1bb8c022d4041dfb4de84/skills/marp-slide/SKILL.md",
+      "snapshot": {
+        "directory": "snapshots/softaworks--agent-toolkit--marp-slide",
+        "spdx": "MIT",
+        "files": {
+          "SKILL.md.upstream": "4244be1fd746625cca59d9d04736357c587b270d8840f750b6ac9894886cf2aa",
+          "LICENSE": "4b4447da5344f8b2d3a8a19ba8366d1ac7a24d9ab4690bd04576dc772ddf8321"
+        }
+      }
+    },
+    {
+      "name": "fzu-marp",
+      "category": "markdown",
+      "note": "福州大学风格 Marp 主题与导出",
+      "repo": "yalishiduozhang/FZU-Marp",
+      "revision": "980987b744a3e894636d2efbbba3416aa07c60d0",
+      "path": "SKILL.md",
+      "spdx": null,
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [],
+      "url": "https://github.com/yalishiduozhang/FZU-Marp/blob/980987b744a3e894636d2efbbba3416aa07c60d0/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "slidev-click-animations",
+      "category": "markdown",
+      "note": "Slidev 专题技能",
+      "repo": "yoanbernabeu/slidev-skills",
+      "revision": "db69c86909b5b18ceb5dad18ded20c8ef26d2929",
+      "path": "skills/animations/slidev-click-animations/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/yoanbernabeu/slidev-skills/blob/db69c86909b5b18ceb5dad18ded20c8ef26d2929/skills/animations/slidev-click-animations/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "slidev-code-blocks",
+      "category": "markdown",
+      "note": "Slidev 专题技能",
+      "repo": "yoanbernabeu/slidev-skills",
+      "revision": "db69c86909b5b18ceb5dad18ded20c8ef26d2929",
+      "path": "skills/code/slidev-code-blocks/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/yoanbernabeu/slidev-skills/blob/db69c86909b5b18ceb5dad18ded20c8ef26d2929/skills/code/slidev-code-blocks/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "slidev-components",
+      "category": "markdown",
+      "note": "Slidev 专题技能",
+      "repo": "yoanbernabeu/slidev-skills",
+      "revision": "db69c86909b5b18ceb5dad18ded20c8ef26d2929",
+      "path": "skills/content/slidev-components/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/yoanbernabeu/slidev-skills/blob/db69c86909b5b18ceb5dad18ded20c8ef26d2929/skills/content/slidev-components/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "slidev-deployment",
+      "category": "markdown",
+      "note": "Slidev 专题技能",
+      "repo": "yoanbernabeu/slidev-skills",
+      "revision": "db69c86909b5b18ceb5dad18ded20c8ef26d2929",
+      "path": "skills/export/slidev-deployment/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/yoanbernabeu/slidev-skills/blob/db69c86909b5b18ceb5dad18ded20c8ef26d2929/skills/export/slidev-deployment/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "slidev-drawings",
+      "category": "markdown",
+      "note": "Slidev 专题技能",
+      "repo": "yoanbernabeu/slidev-skills",
+      "revision": "db69c86909b5b18ceb5dad18ded20c8ef26d2929",
+      "path": "skills/presentation/slidev-drawings/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/yoanbernabeu/slidev-skills/blob/db69c86909b5b18ceb5dad18ded20c8ef26d2929/skills/presentation/slidev-drawings/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "slidev-export",
+      "category": "markdown",
+      "note": "Slidev 专题技能",
+      "repo": "yoanbernabeu/slidev-skills",
+      "revision": "db69c86909b5b18ceb5dad18ded20c8ef26d2929",
+      "path": "skills/export/slidev-export/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/yoanbernabeu/slidev-skills/blob/db69c86909b5b18ceb5dad18ded20c8ef26d2929/skills/export/slidev-export/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "slidev-latex",
+      "category": "markdown",
+      "note": "Slidev 专题技能",
+      "repo": "yoanbernabeu/slidev-skills",
+      "revision": "db69c86909b5b18ceb5dad18ded20c8ef26d2929",
+      "path": "skills/visuals/slidev-latex/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/yoanbernabeu/slidev-skills/blob/db69c86909b5b18ceb5dad18ded20c8ef26d2929/skills/visuals/slidev-latex/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "slidev-layouts",
+      "category": "markdown",
+      "note": "Slidev 专题技能",
+      "repo": "yoanbernabeu/slidev-skills",
+      "revision": "db69c86909b5b18ceb5dad18ded20c8ef26d2929",
+      "path": "skills/content/slidev-layouts/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/yoanbernabeu/slidev-skills/blob/db69c86909b5b18ceb5dad18ded20c8ef26d2929/skills/content/slidev-layouts/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "slidev-magic-move",
+      "category": "markdown",
+      "note": "Slidev 专题技能",
+      "repo": "yoanbernabeu/slidev-skills",
+      "revision": "db69c86909b5b18ceb5dad18ded20c8ef26d2929",
+      "path": "skills/code/slidev-magic-move/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/yoanbernabeu/slidev-skills/blob/db69c86909b5b18ceb5dad18ded20c8ef26d2929/skills/code/slidev-magic-move/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "slidev-mermaid",
+      "category": "markdown",
+      "note": "Slidev 专题技能",
+      "repo": "yoanbernabeu/slidev-skills",
+      "revision": "db69c86909b5b18ceb5dad18ded20c8ef26d2929",
+      "path": "skills/visuals/slidev-mermaid/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/yoanbernabeu/slidev-skills/blob/db69c86909b5b18ceb5dad18ded20c8ef26d2929/skills/visuals/slidev-mermaid/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "slidev-monaco-editor",
+      "category": "markdown",
+      "note": "Slidev 专题技能",
+      "repo": "yoanbernabeu/slidev-skills",
+      "revision": "db69c86909b5b18ceb5dad18ded20c8ef26d2929",
+      "path": "skills/code/slidev-monaco-editor/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/yoanbernabeu/slidev-skills/blob/db69c86909b5b18ceb5dad18ded20c8ef26d2929/skills/code/slidev-monaco-editor/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "slidev-navigation",
+      "category": "markdown",
+      "note": "Slidev 专题技能",
+      "repo": "yoanbernabeu/slidev-skills",
+      "revision": "db69c86909b5b18ceb5dad18ded20c8ef26d2929",
+      "path": "skills/presentation/slidev-navigation/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/yoanbernabeu/slidev-skills/blob/db69c86909b5b18ceb5dad18ded20c8ef26d2929/skills/presentation/slidev-navigation/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "slidev-plantuml",
+      "category": "markdown",
+      "note": "Slidev 专题技能",
+      "repo": "yoanbernabeu/slidev-skills",
+      "revision": "db69c86909b5b18ceb5dad18ded20c8ef26d2929",
+      "path": "skills/visuals/slidev-plantuml/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/yoanbernabeu/slidev-skills/blob/db69c86909b5b18ceb5dad18ded20c8ef26d2929/skills/visuals/slidev-plantuml/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "slidev-presenter-mode",
+      "category": "markdown",
+      "note": "Slidev 专题技能",
+      "repo": "yoanbernabeu/slidev-skills",
+      "revision": "db69c86909b5b18ceb5dad18ded20c8ef26d2929",
+      "path": "skills/presentation/slidev-presenter-mode/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/yoanbernabeu/slidev-skills/blob/db69c86909b5b18ceb5dad18ded20c8ef26d2929/skills/presentation/slidev-presenter-mode/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "slidev-project-structure",
+      "category": "markdown",
+      "note": "Slidev 专题技能",
+      "repo": "yoanbernabeu/slidev-skills",
+      "revision": "db69c86909b5b18ceb5dad18ded20c8ef26d2929",
+      "path": "skills/getting-started/slidev-project-structure/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/yoanbernabeu/slidev-skills/blob/db69c86909b5b18ceb5dad18ded20c8ef26d2929/skills/getting-started/slidev-project-structure/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "slidev-quick-start",
+      "category": "markdown",
+      "note": "Slidev 专题技能",
+      "repo": "yoanbernabeu/slidev-skills",
+      "revision": "db69c86909b5b18ceb5dad18ded20c8ef26d2929",
+      "path": "skills/getting-started/slidev-quick-start/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/yoanbernabeu/slidev-skills/blob/db69c86909b5b18ceb5dad18ded20c8ef26d2929/skills/getting-started/slidev-quick-start/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "slidev-styling",
+      "category": "markdown",
+      "note": "Slidev 专题技能",
+      "repo": "yoanbernabeu/slidev-skills",
+      "revision": "db69c86909b5b18ceb5dad18ded20c8ef26d2929",
+      "path": "skills/customization/slidev-styling/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/yoanbernabeu/slidev-skills/blob/db69c86909b5b18ceb5dad18ded20c8ef26d2929/skills/customization/slidev-styling/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "slidev-syntax-guide",
+      "category": "markdown",
+      "note": "Slidev 专题技能",
+      "repo": "yoanbernabeu/slidev-skills",
+      "revision": "db69c86909b5b18ceb5dad18ded20c8ef26d2929",
+      "path": "skills/content/slidev-syntax-guide/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/yoanbernabeu/slidev-skills/blob/db69c86909b5b18ceb5dad18ded20c8ef26d2929/skills/content/slidev-syntax-guide/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "slidev-themes",
+      "category": "markdown",
+      "note": "Slidev 专题技能",
+      "repo": "yoanbernabeu/slidev-skills",
+      "revision": "db69c86909b5b18ceb5dad18ded20c8ef26d2929",
+      "path": "skills/customization/slidev-themes/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/yoanbernabeu/slidev-skills/blob/db69c86909b5b18ceb5dad18ded20c8ef26d2929/skills/customization/slidev-themes/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "slidev-transitions",
+      "category": "markdown",
+      "note": "Slidev 专题技能",
+      "repo": "yoanbernabeu/slidev-skills",
+      "revision": "db69c86909b5b18ceb5dad18ded20c8ef26d2929",
+      "path": "skills/animations/slidev-transitions/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/yoanbernabeu/slidev-skills/blob/db69c86909b5b18ceb5dad18ded20c8ef26d2929/skills/animations/slidev-transitions/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "md-slides",
+      "category": "markdown",
+      "note": "Markdown 幻灯片工作流",
+      "repo": "zl190/md-slides",
+      "revision": "e5d3f55f3e94cc1c28e6a6cd3a75af219c5a0086",
+      "path": ".claude/skills/md-slides/SKILL.md",
+      "spdx": null,
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [],
+      "url": "https://github.com/zl190/md-slides/blob/e5d3f55f3e94cc1c28e6a6cd3a75af219c5a0086/.claude/skills/md-slides/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "presentation-pitch-deck",
+      "category": "pitch",
+      "note": "融资演示结构与写作",
+      "repo": "aaronvanston/skills-presentations",
+      "revision": "b133d724fbed447abd6d85473100739bdc7b422b",
+      "path": "skills/presentation-pitch-deck/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/aaronvanston/skills-presentations/blob/b133d724fbed447abd6d85473100739bdc7b422b/skills/presentation-pitch-deck/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "pitch-deck",
+      "category": "pitch",
+      "note": "面向投资人的路演资料",
+      "repo": "ailabs-393/ai-labs-claude-skills",
+      "revision": "1a12bc7aadcc7b211f77a7455db454b77a71f827",
+      "path": "dist/skills/pitch-deck/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/ailabs-393/ai-labs-claude-skills/blob/1a12bc7aadcc7b211f77a7455db454b77a71f827/dist/skills/pitch-deck/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "ib-check-deck",
+      "category": "pitch",
+      "note": "融资材料编写与投行材料核对",
+      "repo": "anthropics/financial-services",
+      "revision": "18162e3e891fc005e5e44523e392e73a1a202da8",
+      "path": "plugins/agent-plugins/pitch-agent/skills/ib-check-deck/SKILL.md",
+      "spdx": "Apache-2.0",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/plugins/agent-plugins/pitch-agent/skills/ib-check-deck/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "pitch-deck",
+      "category": "pitch",
+      "note": "融资材料编写与投行材料核对",
+      "repo": "anthropics/financial-services",
+      "revision": "18162e3e891fc005e5e44523e392e73a1a202da8",
+      "path": "plugins/agent-plugins/pitch-agent/skills/pitch-deck/SKILL.md",
+      "spdx": "Apache-2.0",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/plugins/agent-plugins/pitch-agent/skills/pitch-deck/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "yc-pitch-deck-max",
+      "category": "pitch",
+      "note": "路演策划与多格式交付",
+      "repo": "josezuma/yc-pitch-deck-max",
+      "revision": "9fe823e90efcad173dadfe3266ed4bac525b8bb4",
+      "path": ".claude/skills/create/SKILL.md",
+      "spdx": "NOASSERTION",
+      "declared_license": "MIT",
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/josezuma/yc-pitch-deck-max/blob/9fe823e90efcad173dadfe3266ed4bac525b8bb4/.claude/skills/create/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "pitch-deck-reviewer",
+      "category": "pitch",
+      "note": "路演材料审核",
+      "repo": "OneWave-AI/claude-skills",
+      "revision": "57e9c62bc97c0e941c79811f2a460bcb109bfa72",
+      "path": "pitch-deck-reviewer/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/OneWave-AI/claude-skills/blob/57e9c62bc97c0e941c79811f2a460bcb109bfa72/pitch-deck-reviewer/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "pitch-deck",
+      "category": "pitch",
+      "note": "创业融资演示",
+      "repo": "shawnpang/startup-founder-skills",
+      "revision": "4ad31b43eef3ae3755cc57ec7e435dab4699ab44",
+      "path": "skills/pitch-deck/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/shawnpang/startup-founder-skills/blob/4ad31b43eef3ae3755cc57ec7e435dab4699ab44/skills/pitch-deck/SKILL.md",
+      "snapshot": {
+        "directory": "snapshots/shawnpang--startup-founder-skills--pitch-deck",
+        "spdx": "MIT",
+        "files": {
+          "SKILL.md.upstream": "327fb4764ffe5f391de2e7106714c7bef470c4da3771a434003bd141dfe2ee49",
+          "LICENSE": "3e5663dd079aff0d664a1b429b216c9de0c7a0c0759f4d34d1fff311e0279e33"
+        }
+      }
+    },
+    {
+      "name": "k2f-media-kit",
+      "category": "pitch",
+      "note": "融资、销售和对外媒体资料",
+      "repo": "suzheng/k2f",
+      "revision": "722e0f570069a0dd1fa6b27ec24f12f636acdf7e",
+      "path": "skills/marketing/k2f-media-kit/SKILL.md",
+      "spdx": "Apache-2.0",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE",
+        "LICENSE-APACHE",
+        "NOTICE"
+      ],
+      "url": "https://github.com/suzheng/k2f/blob/722e0f570069a0dd1fa6b27ec24f12f636acdf7e/skills/marketing/k2f-media-kit/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "k2f-pitch-deck",
+      "category": "pitch",
+      "note": "融资、销售和对外媒体资料",
+      "repo": "suzheng/k2f",
+      "revision": "722e0f570069a0dd1fa6b27ec24f12f636acdf7e",
+      "path": "skills/presentation/k2f-pitch-deck/SKILL.md",
+      "spdx": "Apache-2.0",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE",
+        "LICENSE-APACHE",
+        "NOTICE"
+      ],
+      "url": "https://github.com/suzheng/k2f/blob/722e0f570069a0dd1fa6b27ec24f12f636acdf7e/skills/presentation/k2f-pitch-deck/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "k2f-sales-deck",
+      "category": "pitch",
+      "note": "融资、销售和对外媒体资料",
+      "repo": "suzheng/k2f",
+      "revision": "722e0f570069a0dd1fa6b27ec24f12f636acdf7e",
+      "path": "skills/presentation/k2f-sales-deck/SKILL.md",
+      "spdx": "Apache-2.0",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE",
+        "LICENSE-APACHE",
+        "NOTICE"
+      ],
+      "url": "https://github.com/suzheng/k2f/blob/722e0f570069a0dd1fa6b27ec24f12f636acdf7e/skills/presentation/k2f-sales-deck/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "ppt-template-creator",
+      "category": "pptx",
+      "note": "抽取 PowerPoint 模板规范",
+      "repo": "anthropics/financial-services",
+      "revision": "18162e3e891fc005e5e44523e392e73a1a202da8",
+      "path": "plugins/vertical-plugins/financial-analysis/skills/ppt-template-creator/SKILL.md",
+      "spdx": "Apache-2.0",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/plugins/vertical-plugins/financial-analysis/skills/ppt-template-creator/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "pptx-author",
+      "category": "pptx",
+      "note": "金融场景 PPTX 编写",
+      "repo": "anthropics/financial-services",
+      "revision": "18162e3e891fc005e5e44523e392e73a1a202da8",
+      "path": "plugins/agent-plugins/pitch-agent/skills/pptx-author/SKILL.md",
+      "spdx": "Apache-2.0",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/plugins/agent-plugins/pitch-agent/skills/pptx-author/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "pptx",
+      "category": "pptx",
+      "note": "官方 PowerPoint 新建、修改、读取与渲染流程",
+      "repo": "anthropics/skills",
+      "revision": "6e83444ffacecd38b93d1be8381967de84a427f6",
+      "path": "skills/pptx/SKILL.md",
+      "spdx": null,
+      "declared_license": "Complete terms in LICENSE.txt",
+      "license_note": "Apache-2.0（技能目录）",
+      "license_paths": [
+        "skills/pptx/LICENSE.txt"
+      ],
+      "url": "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/pptx/SKILL.md",
+      "snapshot": {
+        "directory": "snapshots/anthropics--skills--pptx",
+        "spdx": "Apache-2.0",
+        "files": {
+          "SKILL.md.upstream": "598c981d93f2173b251f86a4bc94e9fb4e4f5ddaa314ba2dd4eca24b7a07808e",
+          "LICENSE.txt": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+        }
+      }
+    },
+    {
+      "name": "consulting-pptx-skill",
+      "category": "pptx",
+      "note": "咨询风格 PPTX",
+      "repo": "carnot-tech/jinba-consulting-pptx-skill",
+      "revision": "3a76687b639de8d7794844e4c27e5e09fb586d38",
+      "path": "SKILL.md",
+      "spdx": "NOASSERTION",
+      "declared_license": null,
+      "license_note": "PolyForm Noncommercial 1.0.0，见上游",
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/carnot-tech/jinba-consulting-pptx-skill/blob/3a76687b639de8d7794844e4c27e5e09fb586d38/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "presentations",
+      "category": "pptx",
+      "note": "PPTX 工作流",
+      "repo": "cerase-ai/presentations-skill",
+      "revision": "dfcbe9e40974b3e1b1150ab19c4b605b133a1665",
+      "path": "SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/cerase-ai/presentations-skill/blob/dfcbe9e40974b3e1b1150ab19c4b605b133a1665/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "pptx-manipulation",
+      "category": "pptx",
+      "note": "PPTX 结构化处理",
+      "repo": "claude-office-skills/skills",
+      "revision": "9c4c7d5cd2813a8936bf2c9fdb174ea883b85a11",
+      "path": "pptx-manipulation/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": "MIT",
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/claude-office-skills/skills/blob/9c4c7d5cd2813a8936bf2c9fdb174ea883b85a11/pptx-manipulation/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "cyber-ppt",
+      "category": "pptx",
+      "note": "咨询报告结构、可编辑 PPTX 与质检",
+      "repo": "crazyykhllc-bit/CyberPPT",
+      "revision": "980e5576565f0673c67ee41b01d20ed66cb8417c",
+      "path": "SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/crazyykhllc-bit/CyberPPT/blob/980e5576565f0673c67ee41b01d20ed66cb8417c/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "marp",
+      "category": "pptx",
+      "note": "演示文稿制作工具包",
+      "repo": "dro42/presentation-kit",
+      "revision": "750ed595a0404c2c498a1f33d58a594c8c18ce10",
+      "path": "skills/marp/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/dro42/presentation-kit/blob/750ed595a0404c2c498a1f33d58a594c8c18ce10/skills/marp/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "hands-on-deck",
+      "category": "pptx",
+      "note": "基于 JSON 补丁的 PowerPoint 操作",
+      "repo": "EveryInc/hands-on-deck",
+      "revision": "a24b996ecff6393ccf39c4fee2b88c493fb0b693",
+      "path": "skills/hands-on-deck/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/EveryInc/hands-on-deck/blob/a24b996ecff6393ccf39c4fee2b88c493fb0b693/skills/hands-on-deck/SKILL.md",
+      "snapshot": {
+        "directory": "snapshots/everyinc--hands-on-deck--hands-on-deck",
+        "spdx": "MIT",
+        "files": {
+          "SKILL.md.upstream": "8fe291608146ca0f9f45d5e800c62940bc84701612b49d040100a5a77f6616fd",
+          "LICENSE": "4a0870f370917b8df17ae1edc7c7a3fa065f7b8067af12fff19e47b64d4f10a6"
+        }
+      }
+    },
+    {
+      "name": "brand-pptx",
+      "category": "pptx",
+      "note": "从现有品牌模板创建材料",
+      "repo": "ferdinandobons/brand-docs",
+      "revision": "97a6e384cb0664cd44ba8113c0b80c9761700670",
+      "path": "skills/brand-pptx/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE",
+        "NOTICE"
+      ],
+      "url": "https://github.com/ferdinandobons/brand-docs/blob/97a6e384cb0664cd44ba8113c0b80c9761700670/skills/brand-pptx/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "ref-to-pptx",
+      "category": "pptx",
+      "note": "从参考图重建可编辑版面",
+      "repo": "forguse/ref-to-pptx-skill",
+      "revision": "e184bf9957871fb722bf7bef210d92142077a99e",
+      "path": "SKILL.md",
+      "spdx": "MIT",
+      "declared_license": "MIT",
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/forguse/ref-to-pptx-skill/blob/e184bf9957871fb722bf7bef210d92142077a99e/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "gorden-ppt-skill",
+      "category": "pptx",
+      "note": "中文模板套用和文本更新",
+      "repo": "GordenSun/GordenPPTSkill",
+      "revision": "7d4a61cbd8363b92e4a30784f8ca460a0a2b0a33",
+      "path": "SKILL.md",
+      "spdx": "NOASSERTION",
+      "declared_license": null,
+      "license_note": "MIT；模板另有使用限制",
+      "license_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "url": "https://github.com/GordenSun/GordenPPTSkill/blob/7d4a61cbd8363b92e4a30784f8ca460a0a2b0a33/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "ppt-master",
+      "category": "pptx",
+      "note": "从源文档构建版式并导出原生 PPTX",
+      "repo": "hugohe3/ppt-master",
+      "revision": "bb99adb650d0f99802ca0b2cd41749e5c57f38da",
+      "path": "skills/ppt-master/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE",
+        "skills/ppt-master/LICENSE"
+      ],
+      "url": "https://github.com/hugohe3/ppt-master/blob/bb99adb650d0f99802ca0b2cd41749e5c57f38da/skills/ppt-master/SKILL.md",
+      "snapshot": {
+        "directory": "snapshots/hugohe3--ppt-master--ppt-master",
+        "spdx": "MIT",
+        "files": {
+          "SKILL.md.upstream": "edb6b0c8a13767c4de7e1d72ee6fc8e869ab7c500ad9ab03c7c7ffb857fc56fd",
+          "LICENSE": "80cefc234c1ec12a8cece4344f16300c634fa03df7891686fcf979e3828f0921"
+        }
+      }
+    },
+    {
+      "name": "pptx-nova",
+      "category": "pptx",
+      "note": "原生可编辑 PowerPoint 创作",
+      "repo": "hustcer/pptx-nova",
+      "revision": "f7036ee7a4e7e8ecc1cb0f4582a307b7bf23d9ee",
+      "path": "pptx-nova/SKILL.md",
+      "spdx": "Apache-2.0",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/hustcer/pptx-nova/blob/f7036ee7a4e7e8ecc1cb0f4582a307b7bf23d9ee/pptx-nova/SKILL.md",
+      "snapshot": {
+        "directory": "snapshots/hustcer--pptx-nova--pptx-nova",
+        "spdx": "Apache-2.0",
+        "files": {
+          "SKILL.md.upstream": "de34406bc8a3eab75e97849c5b4e11d1b8614909f87cf07b0bba9eb9a3846a81",
+          "LICENSE": "94a8512363dff833e90936d6c122aec5beb36c1d04a5b6d08e05228169502003"
+        }
+      }
+    },
+    {
+      "name": "pptx-generator",
+      "category": "pptx",
+      "note": "PPTX 生成",
+      "repo": "jwynia/agent-skills",
+      "revision": "e02ec7e226a6e4f8419fd3b88a1d8e472d421b32",
+      "path": "skills/general/document-processing/presentation/pptx-generator/SKILL.md",
+      "spdx": null,
+      "declared_license": "MIT",
+      "license_note": null,
+      "license_paths": [],
+      "url": "https://github.com/jwynia/agent-skills/blob/e02ec7e226a6e4f8419fd3b88a1d8e472d421b32/skills/general/document-processing/presentation/pptx-generator/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "odp",
+      "category": "pptx",
+      "note": "开放文档 ODP 演示处理",
+      "repo": "leiverkus/open-document-skills",
+      "revision": "5c9986b360e1e318fd8eff5d3538509dfad62a3b",
+      "path": "skills/odp/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": "MIT",
+      "license_note": null,
+      "license_paths": [
+        "LICENSE",
+        "skills/odp/LICENSE.txt"
+      ],
+      "url": "https://github.com/leiverkus/open-document-skills/blob/5c9986b360e1e318fd8eff5d3538509dfad62a3b/skills/odp/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "mck-ppt-design",
+      "category": "pptx",
+      "note": "咨询版式与 python-pptx",
+      "repo": "likaku/Mck-ppt-design-skill",
+      "revision": "49221997c05e0013c6d4f6ec4d9923e936ad058f",
+      "path": "SKILL.md",
+      "spdx": "Apache-2.0",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE",
+        "NOTICE"
+      ],
+      "url": "https://github.com/likaku/Mck-ppt-design-skill/blob/49221997c05e0013c6d4f6ec4d9923e936ad058f/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "presentation-creator",
+      "category": "pptx",
+      "note": "通用演示文稿创作",
+      "repo": "mblode/agent-skills",
+      "revision": "5baae5b03687d64174fee6506d392726a5a6d8f4",
+      "path": "skills/presentation-creator/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE.md"
+      ],
+      "url": "https://github.com/mblode/agent-skills/blob/5baae5b03687d64174fee6506d392726a5a6d8f4/skills/presentation-creator/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "pptx-generator",
+      "category": "pptx",
+      "note": "PPTX 生成",
+      "repo": "MiniMax-AI/skills",
+      "revision": "02853d885acb1abc157477ce00c4d98a8ed14a71",
+      "path": "skills/pptx-generator/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": "MIT",
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/MiniMax-AI/skills/blob/02853d885acb1abc157477ce00c4d98a8ed14a71/skills/pptx-generator/SKILL.md",
+      "snapshot": {
+        "directory": "snapshots/minimax-ai--skills--pptx-generator",
+        "spdx": "MIT",
+        "files": {
+          "SKILL.md.upstream": "6eeb36239fdef35ab133ca462e1ec4674cb96dd9c5cd63da39c29151899bda10",
+          "LICENSE": "eed4ccce37c2d24822da3bd9d5bee7bc12d494741de56ada513d0b97f537fcd0"
+        }
+      }
+    },
+    {
+      "name": "pptx-generator",
+      "category": "pptx",
+      "note": "PPTX 生成",
+      "repo": "nexu-io/open-design",
+      "revision": "de4359c6ee6b4f36f9585b7d6c146e26ccb7f2bf",
+      "path": "skills/pptx-generator/SKILL.md",
+      "spdx": "Apache-2.0",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/nexu-io/open-design/blob/de4359c6ee6b4f36f9585b7d6c146e26ccb7f2bf/skills/pptx-generator/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "powerpoint-slides",
+      "category": "pptx",
+      "note": "PowerPoint 原生公式与图解",
+      "repo": "Noi1r/powerpoint-skill",
+      "revision": "a39cd8cfba332741a96d52bebd2bb378b638364e",
+      "path": "powerpoint-slides/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/Noi1r/powerpoint-skill/blob/a39cd8cfba332741a96d52bebd2bb378b638364e/powerpoint-slides/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "agentbuff-presentation",
+      "category": "pptx",
+      "note": "演示文稿制作工作流",
+      "repo": "nugrahalabib/AgentBuff-Presentation-Skills",
+      "revision": "2aed8cdafec28d76ca9256f3ebda21c3712bd7a4",
+      "path": "SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/nugrahalabib/AgentBuff-Presentation-Skills/blob/2aed8cdafec28d76ca9256f3ebda21c3712bd7a4/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "slides",
+      "category": "pptx",
+      "note": "OpenAI 官方历史版本的幻灯片工作流",
+      "repo": "openai/skills",
+      "revision": "e6afb0d74cc75d220df2faf3dd6c635c2dc6a108",
+      "path": "skills/.curated/slides/SKILL.md",
+      "spdx": null,
+      "declared_license": null,
+      "license_note": "有子目录许可，见上游",
+      "license_paths": [
+        "skills/.curated/slides/LICENSE.txt"
+      ],
+      "url": "https://github.com/openai/skills/blob/e6afb0d74cc75d220df2faf3dd6c635c2dc6a108/skills/.curated/slides/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "slides",
+      "category": "pptx",
+      "note": "从素材构建演示文稿",
+      "repo": "Rich627/slides-skill",
+      "revision": "db697da83e97c4498e9ea1d2abbab7869308534c",
+      "path": "SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/Rich627/slides-skill/blob/db697da83e97c4498e9ea1d2abbab7869308534c/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "powerpoint-slides",
+      "category": "pptx",
+      "note": "PowerPoint 工作流",
+      "repo": "Shimonimposed141/powerpoint-skill",
+      "revision": "dc6b81e5163512607265d3f833d37a512645cdc3",
+      "path": "powerpoint-slides/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/Shimonimposed141/powerpoint-skill/blob/dc6b81e5163512607265d3f833d37a512645cdc3/powerpoint-slides/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "powerpoint",
+      "category": "pptx",
+      "note": "PowerPoint 创作",
+      "repo": "the-open-agent/openagent",
+      "revision": "5a7246932b08d0a7aafdfd56e931615eb9af220f",
+      "path": "skills/powerpoint/SKILL.md",
+      "spdx": "Apache-2.0",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/the-open-agent/openagent/blob/5a7246932b08d0a7aafdfd56e931615eb9af220f/skills/powerpoint/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "wecomcli-pptx",
+      "category": "pptx",
+      "note": "企业微信演示工作流",
+      "repo": "WecomTeam/wecom-cli",
+      "revision": "078e7e10c2c815734892d60b915f155d39e6687b",
+      "path": "skills/wecomcli-pptx/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/WecomTeam/wecom-cli/blob/078e7e10c2c815734892d60b915f155d39e6687b/skills/wecomcli-pptx/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "thekey",
+      "category": "qa",
+      "note": "演示文稿内容与审核",
+      "repo": "Akera-Agency/thekey-skill",
+      "revision": "4d5a534fc5d1f36faa6f4de09c8181e0ec1f34bd",
+      "path": "SKILL.md",
+      "spdx": null,
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [],
+      "url": "https://github.com/Akera-Agency/thekey-skill/blob/4d5a534fc5d1f36faa6f4de09c8181e0ec1f34bd/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "theme-factory",
+      "category": "qa",
+      "note": "为演示文稿选择主题和样式",
+      "repo": "anthropics/skills",
+      "revision": "6e83444ffacecd38b93d1be8381967de84a427f6",
+      "path": "skills/theme-factory/SKILL.md",
+      "spdx": null,
+      "declared_license": "Complete terms in LICENSE.txt",
+      "license_note": "Apache-2.0（技能目录）",
+      "license_paths": [
+        "skills/theme-factory/LICENSE.txt"
+      ],
+      "url": "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/theme-factory/SKILL.md",
+      "snapshot": {
+        "directory": "snapshots/anthropics--skills--theme-factory",
+        "spdx": "Apache-2.0",
+        "files": {
+          "SKILL.md.upstream": "c35893e221e28895c52143cc11bf30e41a44817796b39d4b15727dadc9796552",
+          "LICENSE.txt": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362"
+        }
+      }
+    },
+    {
+      "name": "web-video-presentation",
+      "category": "qa",
+      "note": "网页演示与视频",
+      "repo": "ConardLi/garden-skills",
+      "revision": "f2d7adeaf53dcce3d0eb19cbffe8c04f4c636c2a",
+      "path": "skills/web-video-presentation/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/ConardLi/garden-skills/blob/f2d7adeaf53dcce3d0eb19cbffe8c04f4c636c2a/skills/web-video-presentation/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "slideshow",
+      "category": "qa",
+      "note": "图片幻灯片视频",
+      "repo": "heygen-com/hyperframes",
+      "revision": "61c3c9fad6190d86109eab18ca2604fa68f32a7b",
+      "path": "skills/slideshow/SKILL.md",
+      "spdx": "Apache-2.0",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/heygen-com/hyperframes/blob/61c3c9fad6190d86109eab18ca2604fa68f32a7b/skills/slideshow/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "power-design",
+      "category": "qa",
+      "note": "品牌视觉与设计原则",
+      "repo": "ItsssssJack/power-design",
+      "revision": "f0c4143a38787aa33975b0e1811ccdf27d3014a1",
+      "path": "SKILL.md",
+      "spdx": "NOASSERTION",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/ItsssssJack/power-design/blob/f0c4143a38787aa33975b0e1811ccdf27d3014a1/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "presentation-design",
+      "category": "qa",
+      "note": "演示结构和视觉设计",
+      "repo": "jwynia/agent-skills",
+      "revision": "e02ec7e226a6e4f8419fd3b88a1d8e472d421b32",
+      "path": "skills/general/communication/presentation-design/SKILL.md",
+      "spdx": null,
+      "declared_license": "MIT",
+      "license_note": null,
+      "license_paths": [],
+      "url": "https://github.com/jwynia/agent-skills/blob/e02ec7e226a6e4f8419fd3b88a1d8e472d421b32/skills/general/communication/presentation-design/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "pptx-html-fidelity-audit",
+      "category": "qa",
+      "note": "HTML 与 PPTX 视觉一致性审核",
+      "repo": "nexu-io/open-design",
+      "revision": "de4359c6ee6b4f36f9585b7d6c146e26ccb7f2bf",
+      "path": "skills/pptx-html-fidelity-audit/SKILL.md",
+      "spdx": "Apache-2.0",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/nexu-io/open-design/blob/de4359c6ee6b4f36f9585b7d6c146e26ccb7f2bf/skills/pptx-html-fidelity-audit/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "polished-presentations",
+      "category": "qa",
+      "note": "演示文稿视觉与排版",
+      "repo": "simonmesmith/agent-skills",
+      "revision": "edff645fd97e1e77fc5a040be230bd0e2fe99335",
+      "path": "skills/polished-presentations/SKILL.md",
+      "spdx": "GPL-3.0",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/simonmesmith/agent-skills/blob/edff645fd97e1e77fc5a040be230bd0e2fe99335/skills/polished-presentations/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "slides",
+      "category": "qa",
+      "note": "幻灯片工作流",
+      "repo": "tanght/Agent-Skill",
+      "revision": "3c822f243aae726eeed47d48be9a1a30cc3bfaeb",
+      "path": "slides/SKILL.md",
+      "spdx": null,
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "slides/LICENSE.txt"
+      ],
+      "url": "https://github.com/tanght/Agent-Skill/blob/3c822f243aae726eeed47d48be9a1a30cc3bfaeb/slides/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "data-storytelling",
+      "category": "qa",
+      "note": "PPTX 规格、参考分析、资产、质量与数据叙事",
+      "repo": "wshobson/agents",
+      "revision": "e66c24f24d475dff3d34cc3042038b4003ced44e",
+      "path": "plugins/business-analytics/skills/data-storytelling/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/business-analytics/skills/data-storytelling/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "pptx-deck-context",
+      "category": "qa",
+      "note": "PPTX 规格、参考分析、资产、质量与数据叙事",
+      "repo": "wshobson/agents",
+      "revision": "e66c24f24d475dff3d34cc3042038b4003ced44e",
+      "path": "plugins/pptx-deck-creation/skills/pptx-deck-context/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/pptx-deck-creation/skills/pptx-deck-context/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "pptx-quality-gates",
+      "category": "qa",
+      "note": "PPTX 规格、参考分析、资产、质量与数据叙事",
+      "repo": "wshobson/agents",
+      "revision": "e66c24f24d475dff3d34cc3042038b4003ced44e",
+      "path": "plugins/pptx-deck-creation/skills/pptx-quality-gates/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/pptx-deck-creation/skills/pptx-quality-gates/SKILL.md",
+      "snapshot": {
+        "directory": "snapshots/wshobson--agents--pptx-quality-gates",
+        "spdx": "MIT",
+        "files": {
+          "SKILL.md.upstream": "449219113bda3d26a176399213c8834e131a3f38c76e3ef96a03b8ee2ae625ac",
+          "LICENSE": "f89abb55d9f073f38f1703e4518f0613c788c6174be7f13b8dfe48a1c076c746"
+        }
+      }
+    },
+    {
+      "name": "pptx-reference-deck-analysis",
+      "category": "qa",
+      "note": "PPTX 规格、参考分析、资产、质量与数据叙事",
+      "repo": "wshobson/agents",
+      "revision": "e66c24f24d475dff3d34cc3042038b4003ced44e",
+      "path": "plugins/pptx-deck-creation/skills/pptx-reference-deck-analysis/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/pptx-deck-creation/skills/pptx-reference-deck-analysis/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "pptx-slide-specification",
+      "category": "qa",
+      "note": "PPTX 规格、参考分析、资产、质量与数据叙事",
+      "repo": "wshobson/agents",
+      "revision": "e66c24f24d475dff3d34cc3042038b4003ced44e",
+      "path": "plugins/pptx-deck-creation/skills/pptx-slide-specification/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/pptx-deck-creation/skills/pptx-slide-specification/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "pptx-visual-assets",
+      "category": "qa",
+      "note": "PPTX 规格、参考分析、资产、质量与数据叙事",
+      "repo": "wshobson/agents",
+      "revision": "e66c24f24d475dff3d34cc3042038b4003ced44e",
+      "path": "plugins/pptx-deck-creation/skills/pptx-visual-assets/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/pptx-deck-creation/skills/pptx-visual-assets/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "frontend-slides-editable",
+      "category": "web",
+      "note": "浏览器内拖动与编辑",
+      "repo": "archlizheng/frontend-slides-editable",
+      "revision": "e5663e6a0bdc2c2a673198bab3fb61036a7f20ee",
+      "path": "SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/archlizheng/frontend-slides-editable/blob/e5663e6a0bdc2c2a673198bab3fb61036a7f20ee/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "building-a-beatdeck",
+      "category": "web",
+      "note": "固定画布与演讲节奏控制",
+      "repo": "borjaperfra/beatdeck",
+      "revision": "329a971303bedd3eeaae7c5216317fafdf2ef6a3",
+      "path": "skills/building-a-beatdeck/SKILL.md",
+      "spdx": "NOASSERTION",
+      "declared_license": "MIT",
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/borjaperfra/beatdeck/blob/329a971303bedd3eeaae7c5216317fafdf2ef6a3/skills/building-a-beatdeck/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "dashi-ppt",
+      "category": "web",
+      "note": "浏览器编辑与多格式导出",
+      "repo": "chuspeeism/dashi-ppt-skill",
+      "revision": "d2b75389ca056a3a8fb5b997b79a098acce0c189",
+      "path": "skills/dashi-ppt/SKILL.md",
+      "spdx": "AGPL-3.0",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/chuspeeism/dashi-ppt-skill/blob/d2b75389ca056a3a8fb5b997b79a098acce0c189/skills/dashi-ppt/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "html-slides",
+      "category": "web",
+      "note": "HTML、Markdown 和 PPT 导出工作流",
+      "repo": "claude-office-skills/skills",
+      "revision": "9c4c7d5cd2813a8936bf2c9fdb174ea883b85a11",
+      "path": "html-slides/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": "MIT",
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/claude-office-skills/skills/blob/9c4c7d5cd2813a8936bf2c9fdb174ea883b85a11/html-slides/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "html-to-ppt",
+      "category": "web",
+      "note": "HTML、Markdown 和 PPT 导出工作流",
+      "repo": "claude-office-skills/skills",
+      "revision": "9c4c7d5cd2813a8936bf2c9fdb174ea883b85a11",
+      "path": "html-to-ppt/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": "MIT",
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/claude-office-skills/skills/blob/9c4c7d5cd2813a8936bf2c9fdb174ea883b85a11/html-to-ppt/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "md-slides",
+      "category": "web",
+      "note": "HTML、Markdown 和 PPT 导出工作流",
+      "repo": "claude-office-skills/skills",
+      "revision": "9c4c7d5cd2813a8936bf2c9fdb174ea883b85a11",
+      "path": "md-slides/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": "MIT",
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/claude-office-skills/skills/blob/9c4c7d5cd2813a8936bf2c9fdb174ea883b85a11/md-slides/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "slides",
+      "category": "web",
+      "note": "Markdown 幻灯片工作流",
+      "repo": "GreenKeewi/slidemd",
+      "revision": "79fcd96d16a238be8ecaa5becc2b273c7c2ddb55",
+      "path": "SKILL.md",
+      "spdx": null,
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [],
+      "url": "https://github.com/GreenKeewi/slidemd/blob/79fcd96d16a238be8ecaa5becc2b273c7c2ddb55/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "slides",
+      "category": "web",
+      "note": "技术演示与演讲幻灯片",
+      "repo": "JetBrains/skills",
+      "revision": "3f53782dec7b5424bf6e8efbb90a46ee26f31798",
+      "path": "slides/SKILL.md",
+      "spdx": null,
+      "declared_license": "Apache-2.0",
+      "license_note": null,
+      "license_paths": [
+        "slides/LICENSE.txt"
+      ],
+      "url": "https://github.com/JetBrains/skills/blob/3f53782dec7b5424bf6e8efbb90a46ee26f31798/slides/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "html-ppt",
+      "category": "web",
+      "note": "多主题 HTML 演示",
+      "repo": "lewislulu/html-ppt-skill",
+      "revision": "fd1629067909ff55b36b905476de4e5f26062a1f",
+      "path": "SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/lewislulu/html-ppt-skill/blob/fd1629067909ff55b36b905476de4e5f26062a1f/SKILL.md",
+      "snapshot": {
+        "directory": "snapshots/lewislulu--html-ppt-skill--html-ppt",
+        "spdx": "MIT",
+        "files": {
+          "SKILL.md.upstream": "d30ff36b80424e2d19df9bf99f0bd4c9573335740ae8674f046b876c74193d86",
+          "LICENSE": "a5ed4059e25a3ec35e439abd2623753d1f42d4aa4989ffb5c6b7a97b61f6a949"
+        }
+      }
+    },
+    {
+      "name": "rich-html-presentation",
+      "category": "web",
+      "note": "丰富交互 HTML 演示",
+      "repo": "microsoft/cat-agent-skills",
+      "revision": "8ae0d398403a7dc41b15773a2c93f48586297df6",
+      "path": "submissions/rich-html-presentation/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/microsoft/cat-agent-skills/blob/8ae0d398403a7dc41b15773a2c93f48586297df6/submissions/rich-html-presentation/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "slides",
+      "category": "web",
+      "note": "HTML 幻灯片制作与设计指导",
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "revision": "16ee3db4d23d249c57e95f25f0517ab1d80ffd1d",
+      "path": "cli/assets/skills/slides/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/16ee3db4d23d249c57e95f25f0517ab1d80ffd1d/cli/assets/skills/slides/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "visual-explainer",
+      "category": "web",
+      "note": "解释型 HTML 幻灯片",
+      "repo": "nicobailon/visual-explainer",
+      "revision": "916b21212eac7ed002d00ef5dd12695099775521",
+      "path": "plugins/visual-explainer/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": "MIT",
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/nicobailon/visual-explainer/blob/916b21212eac7ed002d00ef5dd12695099775521/plugins/visual-explainer/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "guizang-ppt-skill",
+      "category": "web",
+      "note": "中文杂志和瑞士风格 HTML 演示",
+      "repo": "op7418/guizang-ppt-skill",
+      "revision": "93d21bf4a73a851907a6eb00acbf30618236667a",
+      "path": "SKILL.md",
+      "spdx": "AGPL-3.0",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/op7418/guizang-ppt-skill/blob/93d21bf4a73a851907a6eb00acbf30618236667a/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "slide-skill",
+      "category": "web",
+      "note": "HTML 演示工作流",
+      "repo": "phodal/claude-code-codex-slide",
+      "revision": "aba3b8e2c86256e0377bd86eaad2d2649d5b9d71",
+      "path": ".agents/skills/slide-skill/SKILL.md",
+      "spdx": null,
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [],
+      "url": "https://github.com/phodal/claude-code-codex-slide/blob/aba3b8e2c86256e0377bd86eaad2d2649d5b9d71/.agents/skills/slide-skill/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "revealjs",
+      "category": "web",
+      "note": "reveal.js 演示",
+      "repo": "ryanbbrown/revealjs-skill",
+      "revision": "d0ccd344c4aaf9f045e5a15be6a2ab67b595796f",
+      "path": "skills/revealjs/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/ryanbbrown/revealjs-skill/blob/d0ccd344c4aaf9f045e5a15be6a2ab67b595796f/skills/revealjs/SKILL.md",
+      "snapshot": {
+        "directory": "snapshots/ryanbbrown--revealjs-skill--revealjs",
+        "spdx": "MIT",
+        "files": {
+          "SKILL.md.upstream": "da9cd7a5528b3ed4049c7a3779965d55c8bffd420fbdf299ec25a1f73f4acd1d",
+          "LICENSE": "8420e97c15e6735d6ce87be8eb1a3e90af53bdacd4b4423dd826e0f1479216e6"
+        }
+      }
+    },
+    {
+      "name": "ppt-agent",
+      "category": "web",
+      "note": "代码驱动演示文稿",
+      "repo": "sunbigfly/ppt-agent-skills",
+      "revision": "13e353776d0ba774eff7c423cc3e529cfe0adbeb",
+      "path": "SKILL.md",
+      "spdx": "NOASSERTION",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/sunbigfly/ppt-agent-skills/blob/13e353776d0ba774eff7c423cc3e529cfe0adbeb/SKILL.md",
+      "snapshot": null
+    },
+    {
+      "name": "frontend-slides",
+      "category": "web",
+      "note": "HTML 演示与 PPTX 转网页",
+      "repo": "zarazhangrui/frontend-slides",
+      "revision": "9906a34d640d2111f724544cbc50f7f130569ae1",
+      "path": "plugins/frontend-slides/skills/frontend-slides/SKILL.md",
+      "spdx": "MIT",
+      "declared_license": null,
+      "license_note": null,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "url": "https://github.com/zarazhangrui/frontend-slides/blob/9906a34d640d2111f724544cbc50f7f130569ae1/plugins/frontend-slides/skills/frontend-slides/SKILL.md",
+      "snapshot": {
+        "directory": "snapshots/zarazhangrui--frontend-slides--frontend-slides",
+        "spdx": "MIT",
+        "files": {
+          "SKILL.md.upstream": "832994fe1dfcce2aa7ceca9a1b7b708eca94becef242713999855f4e946cf4d5",
+          "LICENSE": "62928eb197fe4662d1efc3af0735b3ba5df3c0308badd9a2baf2b619009f5366"
+        }
+      }
+    }
+  ]
+}
