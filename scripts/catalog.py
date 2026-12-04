@@ -4,8 +4,11 @@ import argparse
 import hashlib
 import json
 import re
+import time
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from urllib.parse import quote
+from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parents[1] / "collection"
 CATEGORIES = {
@@ -39,6 +42,7 @@ def license_label(item):
 
 def validate(items):
     seen_sources = set()
+    seen_hashes = set()
     seen_archives = set()
     for item in items:
         source = item["repo"].lower(), item["path"]
@@ -51,6 +55,10 @@ def validate(items):
             raise ValueError(f"Invalid skill path: {source}")
         if item["url"] != source_url(item):
             raise ValueError(f"URL does not match source: {source}")
+        digest = item["upstream_sha256"]
+        if not re.fullmatch(r"[a-f0-9]{64}", digest) or digest in seen_hashes:
+            raise ValueError(f"Invalid or duplicate upstream skill content: {source}")
+        seen_hashes.add(digest)
         snapshot = item["snapshot"]
         if snapshot is None:
             continue
@@ -59,6 +67,8 @@ def validate(items):
             raise ValueError(f"Invalid or duplicate snapshot: {directory}")
         seen_archives.add(directory)
         archived_files = snapshot["files"]
+        if archived_files.get("SKILL.md.upstream") != digest:
+            raise ValueError(f"Snapshot differs from verified upstream file: {directory}")
         if "SKILL.md.upstream" not in archived_files or not any(
             filename.upper().startswith(("LICENSE", "COPYING")) for filename in archived_files
         ):
@@ -73,6 +83,23 @@ def validate(items):
     actual = {entry for entry in (ROOT / "snapshots").iterdir() if entry.is_dir()}
     if seen_archives != actual:
         raise ValueError("Catalog and snapshot directories differ")
+
+
+def verify_upstream(item):
+    url = f"https://raw.githubusercontent.com/{item['repo']}/{item['revision']}/{quote(item['path'])}"
+    request = Request(url, headers={"User-Agent": "ppt-skills-catalog"})
+    for attempt in range(3):
+        try:
+            with urlopen(request, timeout=15) as response:
+                digest = hashlib.sha256(response.read()).hexdigest()
+            break
+        except OSError as exc:
+            if attempt == 2:
+                return f"{item['url']}: {exc}"
+            time.sleep(attempt + 1)
+    if digest != item["upstream_sha256"]:
+        return f"{item['url']}: SHA-256 mismatch"
+    return None
 
 
 def escape(value):
@@ -112,6 +139,7 @@ def render(catalog):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--write", action="store_true", help="regenerate CATALOG.md from catalog.json")
+    parser.add_argument("--online", action="store_true", help="recheck all pinned upstream file hashes")
     args = parser.parse_args()
     catalog = json.loads((ROOT / "catalog.json").read_text(encoding="utf-8"))
     validate(catalog["skills"])
@@ -121,6 +149,12 @@ def main():
         markdown.write_text(expected, encoding="utf-8", newline="\n")
     elif markdown.read_text(encoding="utf-8") != expected:
         parser.error("CATALOG.md is out of date; run scripts/catalog.py --write")
+    if args.online:
+        with ThreadPoolExecutor(max_workers=12) as pool:
+            errors = [error for error in pool.map(verify_upstream, catalog["skills"]) if error]
+        if errors:
+            parser.exit(1, "Upstream validation failed:\n" + "\n".join(errors) + "\n")
+        print(f"Upstream SHA-256 verified: {len(catalog['skills'])} files")
     print(f"Catalog OK: {len(catalog['skills'])} pinned skills")
 
 
